@@ -43,28 +43,3 @@ for (const button of filterButtons) {
     filterStatus.textContent = `${shown} proyectos visibles`;
   });
 }
-
-
-const showcase = document.querySelector('.showcase-controls');
-const coverTitle = document.querySelector('#portada-titulo');
-const coverImage = document.querySelector('#portada-imagen');
-const coverLink = document.querySelector('#portada-enlace');
-const coverButtons = [...showcase.querySelectorAll('button')];
-
-showcase.hidden = false;
-for (const button of coverButtons) {
-  button.addEventListener('click', () => {
-    if (button.getAttribute('aria-pressed') === 'true') return;
-    for (const option of coverButtons) {
-      option.setAttribute('aria-pressed', String(option === button));
-    }
-    coverTitle.textContent = button.textContent;
-    coverLink.href = button.dataset.image;
-    coverLink.dataset.caption = button.dataset.caption;
-    coverLink.setAttribute('aria-label', 'Ampliar imagen de ' + button.textContent);
-    coverImage.src = button.dataset.image;
-    coverImage.alt = button.dataset.caption;
-    coverImage.classList.remove('is-changing');
-    requestAnimationFrame(() => coverImage.classList.add('is-changing'));
-  });
-}
