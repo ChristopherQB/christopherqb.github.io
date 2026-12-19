@@ -168,3 +168,63 @@ h1 { font-size: clamp(2.65rem, 5vw, 5rem); }
 @media (max-width: 575px) {
   h1 { font-size: clamp(2.45rem, 10vw, 3.7rem); }
 }
+
+/* Project showcase and profile section */
+.top {
+  background: #0c0d11;
+  color: #fff;
+  border: 1px solid #202634;
+  border-radius: 14px;
+  padding-inline: clamp(13px, 2.7vw, 30px);
+  margin-top: 14px;
+  min-height: 60px;
+}
+.top .nav-cv { border-color: #50638a; }
+.hero-art {
+  display: grid;
+  gap: 12px;
+  align-content: center;
+  min-height: 0;
+  padding: clamp(10px, 1.8vw, 21px);
+  background-color: #06070a;
+}
+.showcase-window { position: static; width: 100%; }
+.showcase-window a { display: block; }
+.showcase-window a:focus-visible { outline-offset: -4px; }
+.showcase-window img { height: auto; aspect-ratio: 16 / 10; }
+.showcase-controls { display: flex; flex-wrap: wrap; gap: 6px; }
+.showcase-controls[hidden] { display: none; }
+.showcase-controls button {
+  background: #101219;
+  border: 1px solid #46516a;
+  color: #dbe7ff;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font: 650 .72rem/1.4 system-ui, sans-serif;
+  cursor: pointer;
+}
+.showcase-controls button:hover { border-color: #8ebaff; }
+.showcase-controls button[aria-pressed="true"] { background: #205bd8; border-color: #82b2ff; color: #fff; }
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+  gap: clamp(18px, 5vw, 65px);
+  margin: 0 0 52px;
+  padding: clamp(25px, 4vw, 49px);
+  border: 1px solid #202634;
+  border-radius: 18px;
+  background: #0b0c10;
+  color: #f8faff;
+}
+.about-location { color: #8fb8ff; margin: 11px 0 0; font-weight: 650; }
+.about-copy p { margin: 0; max-width: 66ch; color: #d8e1f2; }
+.about-copy p + p { margin-top: 13px; }
+.contact .primary { background: #245de0; }
+@media (prefers-reduced-motion: no-preference) {
+  .showcase-window img.is-changing { animation: show-project .3s ease-out both; }
+}
+@media (max-width: 575px) {
+  .top nav { gap: 9px; font-size: .76rem; }
+  .nav-cv { padding-inline: 8px; }
+  .about { grid-template-columns: 1fr; margin-bottom: 34px; }
+}

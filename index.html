@@ -13,6 +13,7 @@
   <header class="top wrap">
     <a class="brand" href="#inicio" aria-label="Christopher Bojorquez Quevedo, inicio">CB<span>Q</span><b>.</b></a>
     <nav aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
       <a class="nav-cv" href="assets/cv-christopher-publico.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
@@ -30,11 +31,32 @@
           <a class="button secondary" href="assets/cv-christopher-publico.pdf" target="_blank" rel="noopener">Ver CV <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-window art-back"><img src="assets/autogestor.webp" alt=""></div>
-        <div class="art-window art-front"><div class="window-bar"><i></i><i></i><i></i><span>NEXBOOK Dental</span></div><img src="assets/nexbook.webp" alt=""></div>
+      <div class="hero-art" aria-label="Vistas de proyectos">
+        <div class="art-window showcase-window">
+          <div class="window-bar"><i></i><i></i><i></i><span id="portada-titulo">NEXBOOK Dental</span></div>
+          <a id="portada-enlace" href="assets/nexbook.webp" data-caption="Agenda diaria de NEXBOOK Dental · Datos ficticios" aria-label="Ampliar imagen de NEXBOOK Dental">
+            <img id="portada-imagen" src="assets/nexbook.webp" alt="Agenda diaria de NEXBOOK Dental">
+          </a>
+        </div>
+        <div class="showcase-controls" role="group" aria-label="Elegir proyecto de portada" hidden>
+          <button type="button" data-image="assets/nexbook.webp" data-caption="Agenda diaria de NEXBOOK Dental" aria-pressed="true">NEXBOOK Dental</button>
+          <button type="button" data-image="assets/cobasecurity.webp" data-caption="Control Biométrico de CobaSecurity" aria-pressed="false">CobaSecurity</button>
+          <button type="button" data-image="assets/autogestor.webp" data-caption="Inventario de AutoGestor" aria-pressed="false">AutoGestor</button>
+        </div>
       </div>
     </section>
+
+    <section class="about" id="sobre-mi" aria-labelledby="sobre-mi-titulo">
+      <div>
+        <h2 id="sobre-mi-titulo">Sobre mí</h2>
+        <p class="about-location">Campeche, México</p>
+      </div>
+      <div class="about-copy">
+        <p>Soy egresado de Ingeniería en Sistemas Computacionales del Instituto Tecnológico Superior de Escárcega, con título pendiente. Empecé con una app del clima en React. Durante mi residencia en COBACAM di el salto a un sistema de asistencia que combinaba una interfaz web con un lector de huellas.</p>
+        <p>Hoy me interesa resolver la lógica detrás de cada aplicación: diseñar una API clara, definir quién puede acceder a los datos y probar los casos en los que algo puede fallar. También disfruto construir la interfaz para llevar esas decisiones hasta la pantalla que usa el usuario.</p>
+      </div>
+    </section>
+
 
     <section id="proyectos" aria-labelledby="proyectos-titulo">
       <div class="section-head">
@@ -91,7 +113,7 @@
     </section>
 
     <section id="contacto" class="contact" aria-labelledby="contacto-titulo">
-      <div><h2 id="contacto-titulo">Hablemos</h2><p>Incorporación inmediata. Disponible para trabajo remoto en México o presencial e híbrido en Mérida y Campeche.</p><a class="contact-email" href="mailto:christoqueved@gmail.com">christoqueved@gmail.com</a></div>
+      <div><h2 id="contacto-titulo">Hablemos</h2><p>Incorporación inmediata. Disponible para trabajo remoto en México o presencial e híbrido en Mérida y Campeche.</p><a class="contact-email" href="mailto:christomdf@gmail.com">christomdf@gmail.com</a></div>
       <div class="actions">
         <a class="button primary" href="https://www.linkedin.com/in/christopher-bojorquez-quevedo-28858b413/">LinkedIn <span aria-hidden="true">↗</span></a>
         <a class="button secondary" href="https://github.com/ChristopherQB">GitHub <span aria-hidden="true">↗</span></a>
