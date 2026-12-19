@@ -113,23 +113,24 @@ a:focus-visible, button:focus-visible { outline-color: #86bbff; }
 .role::before { background: #64aaff; box-shadow: 0 0 14px #308cff; }
 h1, h2 { font-family: system-ui, sans-serif; font-weight: 740; letter-spacing: -.075em; }
 h1 { font-size: clamp(2.65rem, 5vw, 5rem); }
-.primary { background: #245de0; color: white; }
+.primary { background: #101116; color: white; }
 .primary:hover { background: #3372fa; }
 .secondary:hover { background: #eaf1ff; }
 .hero-art {
   border: 1px solid #294775;
-  background-color: #10192b;
-  background-image: linear-gradient(#74a8f721 1px, transparent 1px), linear-gradient(90deg, #74a8f721 1px, transparent 1px), radial-gradient(ellipse at 67% 65%, #214d97 0, transparent 72%);
+  background-color: #0a0b0f;
+  background-image: linear-gradient(#74a8f721 1px, transparent 1px), linear-gradient(90deg, #74a8f721 1px, transparent 1px), radial-gradient(ellipse at 67% 65%, #142650 0, transparent 72%);
 }
 .art-window { border-color: #7198db; box-shadow: 0 18px 55px #020610bb; }
-.window-bar { background: #172746; }
+.window-bar { background: #111319; }
 .window-bar i { background: #87baff; }
 .project { transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
 .project:focus-within, .project:hover { border-color: #5a87d0; box-shadow: 0 12px 34px #163d7d1f; }
 .shot span { background: #131e32; color: #b9d7ff; border: 1px solid #436191; }
-.contact { border: 1px solid #294775; background: linear-gradient(115deg,#131c2c,#13284a); }
+.contact { border: 1px solid #294775; background: linear-gradient(115deg,#090a0e,#121521); }
 .contact p { color: #d0ddf4; }
-.contact .primary { background: #245de0; color: white; }
+.contact-email { display: inline-block; margin-top: 10px; color: #aacaFF; text-underline-offset: 4px; font-size: .9rem; }
+.contact .primary { background: #101116; color: white; }
 .contact .primary:hover { background: #3372fa; }
 .contact .secondary { border-color: #748bb4; }
 .contact .secondary:hover { background: #23395d; }
