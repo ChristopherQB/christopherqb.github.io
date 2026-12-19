@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Christopher Bojorquez Quevedo, desarrollador de software junior con enfoque en backend.">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>Christopher Bojorquez Quevedo | Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="#inicio" aria-label="Christopher Bojorquez Quevedo, inicio">CB<span>Q</span><b>.</b></a>
+    <nav aria-label="Navegación principal">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-cv" href="assets/cv-christopher-publico.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="inicio" class="wrap">
+    <section class="hero" aria-labelledby="nombre">
+      <div class="intro">
+        <p class="role">Desarrollador de software junior</p>
+        <h1 id="nombre">Christopher<br>Bojorquez Quevedo<span>.</span></h1>
+        <p class="intro-text">Desarrollo aplicaciones web con enfoque en backend. Trabajo con Java, Spring Boot, Python y PostgreSQL, y también construyo interfaces con React y TypeScript.</p>
+        <div class="actions">
+          <a class="button primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="assets/cv-christopher-publico.pdf" target="_blank" rel="noopener">Ver CV <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-window art-back"><img src="assets/autogestor.webp" alt=""></div>
+        <div class="art-window art-front"><div class="window-bar"><i></i><i></i><i></i><span>NEXBOOK Dental</span></div><img src="assets/nexbook.webp" alt=""></div>
+      </div>
+    </section>
+
+    <section id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="section-head">
+        <h2 id="proyectos-titulo">Proyectos</h2>
+        <a class="text-link" href="https://github.com/ChristopherQB">Mi GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <a class="shot coba" href="assets/cobasecurity.webp" data-caption="Control Biométrico de CobaSecurity · Demo local" aria-label="Ampliar captura de Control Biométrico">
+            <img src="assets/cobasecurity.webp" alt="Control Biométrico de CobaSecurity con estado del lector y controles de entrada y salida" width="1440" height="950" loading="lazy"><span aria-hidden="true">↗</span>
+          </a>
+          <div class="project-body">
+            <p class="project-type">Residencia profesional · COBACAM</p>
+            <h3>CobaSecurity</h3>
+            <p>Sistema de asistencia escolar. Integré un lector de huellas ZKTeco y el registro manual desde el navegador, con avisos por correo a tutores.</p>
+            <ul class="stack" aria-label="Tecnologías de CobaSecurity"><li>Java</li><li>Spring Boot</li><li>Python</li><li>Next.js</li></ul>
+            <a class="text-link project-link" href="https://github.com/ChristopherQB/CobaSecurity#capturas">Código y capturas <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <a class="shot dental" href="assets/nexbook.webp" data-caption="Agenda diaria de NEXBOOK Dental · Datos ficticios" aria-label="Ampliar captura de la agenda de NEXBOOK Dental">
+            <img src="assets/nexbook.webp" alt="Agenda de NEXBOOK Dental con una cita de demostración" width="1440" height="950" loading="lazy"><span aria-hidden="true">↗</span>
+          </a>
+          <div class="project-body">
+            <p class="project-type">Proyecto personal</p>
+            <h3>NEXBOOK Dental</h3>
+            <p>Gestión de citas y expedientes dentales. Implementé permisos por rol, separación de datos por consultorio y validación para evitar reservas simultáneas.</p>
+            <ul class="stack" aria-label="Tecnologías de NEXBOOK Dental"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li><li>React</li></ul>
+            <a class="text-link project-link" href="assets/pacientes.webp" data-caption="Directorio de pacientes de NEXBOOK Dental · Datos ficticios">Ver directorio <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <a class="shot auto" href="assets/autogestor.webp" data-caption="Inventario de AutoGestor · Datos ficticios" aria-label="Ampliar captura del inventario vehicular">
+            <img src="assets/autogestor.webp" alt="Inventario de AutoGestor con tarjetas de vehículos, precios y estados" width="1440" height="1483" loading="lazy"><span aria-hidden="true">↗</span>
+          </a>
+          <div class="project-body">
+            <p class="project-type">Proyecto personal · Desplegado en Render</p>
+            <h3>AutoGestor</h3>
+            <p>Inventario vehicular con filtros, fotografías y permisos por rol. Construí la API REST y la desplegué en Render con PostgreSQL en Neon.</p>
+            <ul class="stack" aria-label="Tecnologías de AutoGestor"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Cloudinary</li></ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/ChristopherQB/Autogestor">Código <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://autogestor-lkvy.onrender.com/docs">Swagger <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact" aria-labelledby="contacto-titulo">
+      <div><h2 id="contacto-titulo">Hablemos</h2><p>Incorporación inmediata. Disponible para trabajo remoto en México o presencial e híbrido en Mérida y Campeche.</p></div>
+      <div class="actions">
+        <a class="button primary" href="https://www.linkedin.com/in/christopher-bojorquez-quevedo-28858b413/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="https://github.com/ChristopherQB">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Christopher Bojorquez Quevedo</span><a href="#inicio">Volver arriba ↑</a></footer>
+
+  <dialog id="captura" aria-labelledby="captura-titulo">
+    <div class="dialog-head"><p id="captura-titulo"></p><form method="dialog"><button type="submit" aria-label="Cerrar captura">×</button></form></div>
+    <img id="captura-imagen" alt="">
+  </dialog>
+</body>
+</html>
+
+
